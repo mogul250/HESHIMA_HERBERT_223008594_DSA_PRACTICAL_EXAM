@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 print("Implementing a Circular Queue and Performing enqueue and deque operations for managing data:")
 class CircularQueue:
     def __init__(self, size):
